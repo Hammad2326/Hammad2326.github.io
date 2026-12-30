@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.nanheqadam.app",
+      "sha256_cert_fingerprints": [
+        "46:37:84:CD:74:1B:97:A0:C0:C4:D0:34:90:95:8F:6A:AD:0D:EF:6D:D3:45:6A:BF:6B:A2:D9:74:03:4F:10:04",
+        "6D:76:36:7C:FA:10:A0:88:00:81:3C:D0:15:19:7B:18:50:0E:F8:82:A1:DA:5C:FB:75:62:65:73:97:75:DB:F0"
+      ]
+    }
+  }
+]
